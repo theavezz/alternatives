@@ -1,0 +1,60 @@
+html {
+    background-color: black;
+    font-family: 'Courier New', Courier, monospace;
+    text-align:left
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    margin-top: 70px;
+    margin-bottom: 70px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+h1, h2 {
+    margin-top: 30px;
+}
+
+h1, h2, h3 {
+    color: whitesmoke;
+}
+
+a {
+    color: #CF0F47;
+}
+
+p {
+    color:#FFDEDE
+}
+
+.open {
+    color:#ff2f6e;
+}
+
+.closed {
+    color: #CF0F47;
+}
+
+::-moz-selection { /*firefox*/
+  color: black;
+  background: #CF0F47
+}
+
+::selection {
+  color: black;
+  background: #CF0F47;
+}
